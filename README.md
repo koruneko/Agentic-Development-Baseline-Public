@@ -1,6 +1,6 @@
 # Agentic Development Baseline
 
-**Public Preview · v0.1.0-preview.1**   |   [日本語](README.ja.md)   |   [Adoption guide](docs/adoption.md)   |   [MIT](LICENSE)
+**Public Preview · v0.1.0-preview.1**   |   [**日本語で読む（導入・検証・評価への参加）**](README.ja.md)   |   [Adoption guide](docs/adoption.md)   |   [MIT](LICENSE)
 
 A coding agent finishes a change and every test passes. How do you know it built the right thing, respected the architecture, and stayed within the authority you gave it?
 
@@ -38,6 +38,6 @@ Open the [queue exercise](examples/queue/README.md). Give an agent the task in t
 
 Seven scenarios are available. **No evaluation runs are included for this edition.** Earlier development trials were limited to a single system. See the [evidence limits](evals/README.md#run-records). Repository checks validate structure and test helpers. Independent, comparable runs are still needed to judge agent behavior, overhead and transfer across clients.
 
-Some optional guidance and the GATE-001 scenario are in Japanese. Product behavior may change. Check the adapter and its sources before relying on it.
+The [Japanese guide](README.ja.md) covers setup, verification and reporting. Some optional guidance and the GATE-001 scenario are in Japanese. Product behavior may change. Check the adapter and its sources before relying on it.
 
 [Report an evaluation](CONTRIBUTING.md) · [Report a security concern](SECURITY.md) · [Release notes](CHANGELOG.md)

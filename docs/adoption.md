@@ -4,11 +4,11 @@ Requirement level: **CORE**
 Maturity: **EXPERIMENTAL**  
 Scope: **PROJECT**
 
-This contract applies to downstream projects participating in the v0.1 pilot.
+This guide defines the minimum adoption requirements for projects evaluating Agentic Development Baseline during the v0.1 Public Preview.
 
-This document defines the minimum contract for applying Agentic Development Baseline to a downstream project during the v0.1 pilot.
+In this guide, a **pilot** is a trial in a real project. Record which rules apply, check that the agent can find them, and use comparable starting conditions across runs. Each project chooses when to adopt updates.
 
-The goal is not automatic synchronization. The goal is to make each pilot's effective rules identifiable, reachable by the agent, and comparable across runs.
+[日本語で導入手順を読む](../README.ja.md#自分のプロジェクトに導入する)
 
 ## 1. Pin the baseline revision
 
